@@ -1,0 +1,56 @@
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    flex-wrap: wrap;
+    padding: 20px;
+    box-sizing: border-box;
+    height: 100vh; 
+  }
+  
+  
+  .event-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(to bottom, #681a63 0%, #3c1c65 62%, #312060 100%);
+    margin: 10px;
+    width: 300px; 
+  }
+  
+  
+  .event-card-title {
+    font-size: 25px;
+    color: whitesmoke;
+    margin-bottom: 10px;
+  }
+  
+  
+  .event-card-text {
+    font-size: 18px;
+    color: white;
+  }
+  
+  
+  .event-card-body {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  
+  .img-container {
+    flex-grow: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; 
+    height: 200px; 
+    border-radius: 8px 8px 0 0; 
+  }
+  
+  .img-fluid {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px 8px 0 0; 
+  }

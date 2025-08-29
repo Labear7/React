@@ -1,0 +1,60 @@
+.event-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(to bottom, #681a63 0%, #3c1c65 62%, #312060 100%);
+}
+
+.event-card-title {
+  font-size: 25px;
+  color: whitesmoke;
+  margin-bottom: 10px; 
+}
+
+.event-card-text {
+  font-size: 18px;
+  color: white;
+}
+
+.event-card-body {
+  padding: 30px;
+}
+
+.evt-pagination {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  padding: 10px 0;
+}
+
+.evt-pages-number {
+  font-size: 16px;
+  margin: 0 8px;
+}
+
+.previous-button-margin,
+.next-button-margin {
+  margin-top: 15px;
+}
+
+.event-cards-buttons-margin {
+  margin-right: 10px; 
+  margin-top: 20px;
+}
+
+.evt-pagination-btn {
+  background-color: #007bff;
+  color: #fff;
+  padding: 8px 16px;
+  margin: 0 4px;
+  cursor: pointer;
+  outline: none;
+}
+
+.event-card-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding: 20px;
+  box-sizing: border-box;
+}
